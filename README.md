@@ -11,6 +11,7 @@ It is suggested you write each concept in your own words in column C
 Download the Excel or PDF file:
 
 - SecAI+ Cheat Sheet.xlsx
+- SecAI+ Cheat Sheet.pdf
 
 ## Author
 
