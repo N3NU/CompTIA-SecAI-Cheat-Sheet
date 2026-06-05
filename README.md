@@ -1,6 +1,6 @@
 # SecAI+ Cheat Sheet
 
-This cheat sheet contains 250+ concepts from the CompTIA SecAI+ (CYCY0-001) exam objectives.
+This cheat sheet contains 250+ concepts from the CompTIA SecAI+ (CY0-001) exam objectives.
 
 The content was created during my exam preparation and is intended as a study aid for candidates preparing for the certification.
 
