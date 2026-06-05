@@ -8,7 +8,7 @@ It is suggested you write each concept in your own words in column C
 
 ## Download
 
-Download the Excel file:
+Download the Excel or PDF file:
 
 - SecAI+ Cheat Sheet.xlsx
 
